@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tundra vs. Equator: A Seminar Notebook</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,700;1,400&family=Patrick+Hand&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Lora', serif;
+            background-color: #fdfaf4;
+            background-image: url('https://www.transparenttextures.com/patterns/paper.png');
+            color: #3d3d3d;
+        }
+        h1, h2, h3, h4, a, button {
+            font-family: 'Patrick Hand', cursive;
+            letter-spacing: 1px;
+        }
+        .hero-bg {
+            background-color: transparent;
+        }
+        .notebook-page {
+            background-color: #ffffff;
+            padding: 2.5rem;
+            border-radius: 0.25rem;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05), 0 10px 20px rgba(0,0,0,0.05);
+            border: 1px solid #e2e8f0;
+            margin: 1rem 0;
+        }
+        .notebook-page-alt {
+             transform: rotate(0.5deg);
+        }
+         .notebook-page:not(.notebook-page-alt) {
+             transform: rotate(-0.5deg);
+        }
+        section {
+            scroll-margin-top: 60px;
+        }
+        .seminar-slide {
+            min-height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        .text-shadow-lg {
+           text-shadow: none;
+        }
+        header {
+            font-family: 'Lora', serif;
+        }
+    </style>
+</head>
+<body class="text-gray-700">
+
+    <!-- Header & Navigation -->
+    <header id="header" class="bg-white/80 backdrop-blur-md shadow-sm fixed top-0 left-0 right-0 z-50 transition-all duration-300">
+        <div class="container mx-auto px-6 py-3 flex justify-between items-center">
+            <div class="font-bold text-lg text-gray-800">GHS Mannancherry | 10 E</div>
+            <nav class="hidden md:flex space-x-8">
+                <a href="#climate" class="text-gray-600 hover:text-blue-600 transition text-lg">Climate</a>
+                <a href="#flora" class="text-gray-600 hover:text-blue-600 transition text-lg">Flora</a>
+                <a href="#fauna" class="text-gray-600 hover:text-blue-600 transition text-lg">Fauna</a>
+                <a href="#human-life" class="text-gray-600 hover:text-blue-600 transition text-lg">Human Life</a>
+                <a href="#challenges" class="text-gray-600 hover:text-blue-600 transition text-lg">Challenges</a>
+                <a href="#about" class="text-gray-600 hover:text-blue-600 transition text-lg">About</a>
+            </nav>
+             <!-- Mobile Menu Button -->
+            <button id="mobile-menu-button" class="md:hidden focus:outline-none">
+                <svg class="w-6 h-6 text-gray-800" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4 bg-white/80 backdrop-blur-md">
+             <a href="#climate" class="block py-2 text-gray-600 hover:text-blue-600 transition text-lg">Climate</a>
+             <a href="#flora" class="block py-2 text-gray-600 hover:text-blue-600 transition text-lg">Flora</a>
+             <a href="#fauna" class="block py-2 text-gray-600 hover:text-blue-600 transition text-lg">Fauna</a>
+             <a href="#human-life" class="block py-2 text-gray-600 hover:text-blue-600 transition text-lg">Human Life</a>
+             <a href="#challenges" class="block py-2 text-gray-600 hover:text-blue-600 transition text-lg">Challenges</a>
+             <a href="#about" class="block py-2 text-gray-600 hover:text-blue-600 transition text-lg">About</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Section 1: Hero Header -->
+        <section id="home" class="h-screen min-h-[700px] flex items-center justify-center text-gray-800 text-center hero-bg p-6">
+            <div class="max-w-4xl">
+                <h1 class="text-6xl md:text-7xl lg:text-8xl font-bold tracking-tight">TUNDRA vs. EQUATOR</h1>
+                <h2 class="text-4xl md:text-5xl lg:text-6xl font-semibold tracking-tight mb-4 text-gray-600">Earth's Extreme Biomes</h2>
+                <p class="text-lg md:text-xl max-w-3xl mx-auto mb-8 font-light italic">
+                    "Good morning to our respected teacher, Fousiya Mam, and all my dear friends. Today, for our Social Science seminar, I will be presenting an exploration of Earth's most contrasting environments: the Tundra and the Equator. This presentation will journey from the frozen, vast plains of the Arctic Tundra to the vibrant, humid heart of the Equatorial rainforests. We will investigate their unique climates, the resilient flora and fauna, the human cultures that have adapted to these extremes, and the critical challenges they face in our rapidly changing world. Let's begin our journey into these two fascinating biomes."
+                </p>
+                <a href="#climate" class="inline-block bg-amber-800 text-white font-bold py-3 px-8 rounded-full hover:bg-amber-900 transition-transform transform hover:scale-105 shadow-lg text-2xl">
+                    Begin the Journey
+                </a>
+            </div>
+        </section>
+
+        <!-- Section 2: The Climatic Divide -->
+        <section id="climate" class="py-20 seminar-slide">
+            <div class="container mx-auto px-6">
+                <div class="notebook-page">
+                    <h2 class="text-5xl lg:text-6xl font-bold text-center mb-12 text-gray-800 border-b-2 border-gray-200 pb-4">The Climatic Divide</h2>
+                    <div class="grid md:grid-cols-2 gap-12 items-start">
+                        <!-- Tundra Climate -->
+                        <div>
+                            <h3 class="text-4xl font-semibold text-blue-700 mb-4">Tundra Climate</h3>
+                            <ul class="list-disc list-inside text-left space-y-2 text-lg">
+                                <li><strong>Temperature:</strong> Long, cold winters (-34°C) and short, cool summers (3-12°C).</li>
+                                <li><strong>Precipitation:</strong> Very low, similar to a desert (15-25 cm per year).</li>
+                                <li><strong>Unique Feature:</strong> Permafrost, a permanently frozen layer of soil.</li>
+                            </ul>
+                        </div>
+                        <!-- Equatorial Climate -->
+                        <div>
+                            <h3 class="text-4xl font-semibold text-green-700 mb-4">Equatorial Climate</h3>
+                            <ul class="list-disc list-inside text-left space-y-2 text-lg">
+                                <li><strong>Temperature:</strong> Consistently high year-round (25-27°C).</li>
+                                <li><strong>Precipitation:</strong> Very high, with heavy rainfall throughout the year (>200 cm per year).</li>
+                                <li><strong>Unique Feature:</strong> Constant high humidity and lack of distinct seasons.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Flora -->
+        <section id="flora" class="py-20 seminar-slide">
+             <div class="container mx-auto px-6">
+                <div class="notebook-page notebook-page-alt">
+                    <h2 class="text-5xl lg:text-6xl font-bold text-center mb-12 text-gray-800 border-b-2 border-gray-200 pb-4">Flora: Adaptations</h2>
+                    <div class="grid md:grid-cols-2 gap-12 items-start">
+                        <!-- Tundra Flora -->
+                        <div>
+                            <h3 class="text-4xl font-semibold mb-6 text-blue-700">Tundra Flora</h3>
+                            <ul class="list-disc list-inside space-y-2 text-lg">
+                                <li><strong>Dominant Plants:</strong> Mosses, lichens, sedges, and dwarf shrubs.</li>
+                                <li><strong>Adaptations:</strong> Grow low to the ground to avoid wind, small leaves to retain moisture, and rapid flowering in short summers.</li>
+                            </ul>
+                        </div>
+                        <!-- Equatorial Flora -->
+                        <div>
+                            <h3 class="text-4xl font-semibold mb-6 text-green-700">Equatorial Flora</h3>
+                            <ul class="list-disc list-inside space-y-2 text-lg">
+                                <li><strong>Dominant Plants:</strong> Tall broadleaf evergreen trees, vines (lianas), orchids, bromeliads creating multiple canopy layers.</li>
+                                <li><strong>Adaptations:</strong> Buttress roots for support, drip tips on leaves to shed rain, and competition for sunlight.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Fauna -->
+        <section id="fauna" class="py-20 seminar-slide">
+            <div class="container mx-auto px-6">
+                <div class="notebook-page">
+                    <h2 class="text-5xl lg:text-6xl font-bold text-center mb-12 text-gray-800 border-b-2 border-gray-200 pb-4">Fauna: Survival</h2>
+                    <div class="grid md:grid-cols-2 gap-12 items-start">
+                         <!-- Tundra Fauna -->
+                        <div>
+                            <h3 class="text-4xl font-semibold mb-6 text-blue-700">Tundra Fauna</h3>
+                            <ul class="list-disc list-inside space-y-2 text-lg">
+                                <li><strong>Key Animals:</strong> Arctic fox, caribou, snowy owl, lemmings, musk ox.</li>
+                                <li><strong>Adaptations:</strong> Thick fur and blubber for insulation, camouflage (white in winter), and migration to find food.</li>
+                            </ul>
+                        </div>
+                        <!-- Equatorial Fauna -->
+                        <div>
+                            <h3 class="text-4xl font-semibold mb-6 text-green-700">Equatorial Fauna</h3>
+                            <ul class="list-disc list-inside space-y-2 text-lg">
+                                <li><strong>Key Animals:</strong> Jaguar, toucan, poison dart frog, sloth, monkeys. Incredibly high biodiversity.</li>
+                                <li><strong>Adaptations:</strong> Arboreal (tree-dwelling) lifestyle, vibrant camouflage, specialization in diet to reduce competition.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: Human Life -->
+        <section id="human-life" class="py-20 seminar-slide">
+            <div class="container mx-auto px-6">
+                 <div class="notebook-page notebook-page-alt">
+                    <h2 class="text-5xl lg:text-6xl font-bold text-center mb-12 text-gray-800 border-b-2 border-gray-200 pb-4">Human Life & Tradition</h2>
+                     <div class="grid md:grid-cols-2 gap-12 items-start">
+                        <div>
+                            <h3 class="text-4xl font-semibold mb-2 text-blue-700">Tundra Peoples</h3>
+                            <p class="text-lg">Indigenous peoples of the Tundra, like the Inuit and Sami, have developed remarkable adaptations to survive in one of the harshest environments on Earth, relying on ancient traditions of hunting and herding.</p>
+                        </div>
+                        <div>
+                            <h3 class="text-4xl font-semibold mb-2 text-green-700">Equatorial Peoples</h3>
+                            <p class="text-lg">In Equatorial regions, indigenous communities like those in the Amazon and Congo Basins possess deep, traditional knowledge of the forest, living in harmony with its immense biodiversity for millennia.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Section 6: Modern Challenges -->
+        <section id="challenges" class="py-20 seminar-slide">
+            <div class="container mx-auto px-6">
+                <div class="notebook-page">
+                    <h2 class="text-5xl lg:text-6xl font-bold text-center mb-12 text-gray-800 border-b-2 border-gray-200 pb-4">A Precarious Future</h2>
+                     <div class="grid md:grid-cols-2 gap-12 items-start">
+                        <div>
+                             <h4 class="text-4xl font-bold mb-3 text-blue-700">Tundra Under Threat</h4>
+                             <ul class="space-y-3 text-lg">
+                                 <li class="flex items-start"><svg class="w-6 h-6 text-blue-500 mr-3 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg><span><strong>Climate Change:</strong> Rapid warming is causing permafrost to thaw, releasing greenhouse gases and altering the landscape.</span></li>
+                                 <li class="flex items-start"><svg class="w-6 h-6 text-blue-500 mr-3 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 18.657A8 8 0 016.343 7.343S7 9 9 10c0-2 .5-5-2.5-6 1.5 2.5 2.5 4.5 2.5 6.5-1.5-1.5-3-2.5-4-3.5C2.73 2.73 2 5.03 2 7c0 4.418 3.582 8 8 8s8-3.582 8-8c0-1.97-.73-3.77-1.95-5.185.05.162.05.328.05.5a8.002 8.002 0 01-2.45 5.516z"></path></svg><span><strong>Resource Extraction:</strong> Oil, gas, and mineral exploration threaten fragile ecosystems.</span></li>
+                             </ul>
+                        </div>
+                         <div>
+                             <h4 class="text-4xl font-bold mb-3 text-green-700">Equator in Crisis</h4>
+                             <ul class="space-y-3 text-lg">
+                                 <li class="flex items-start"><svg class="w-6 h-6 text-green-500 mr-3 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.121 14.121L19 19m-7-7l7-7m-7 7l-2.879 2.879a5 5 0 000 7.071V19h2.879a5 5 0 007.071 0L19 19M5 5l2.879 2.879m0 0a5 5 0 010 7.071V19h2.879a5 5 0 017.071 0L19 19"></path></svg><span><strong>Deforestation:</strong> Clearing land for agriculture, logging, and mining is destroying habitats at an alarming rate.</span></li>
+                                 <li class="flex items-start"><svg class="w-6 h-6 text-green-500 mr-3 flex-shrink-0 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg><span><strong>Biodiversity Loss:</strong> Habitat destruction is leading to the extinction of countless species, many not yet discovered.</span></li>
+                             </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 7: About / Conclusion -->
+        <section id="about" class="py-20 bg-amber-50">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-5xl font-bold mb-4 text-amber-900">Thank You!</h2>
+                <p class="max-w-3xl mx-auto text-lg mb-8 text-amber-800">
+                    This journey from the frozen Tundra to the vibrant Equator highlights our planet's incredible diversity. Both biomes, though polar opposites, are equally vital and fragile. Understanding their unique characteristics and the challenges they face is the first step towards ensuring their preservation for future generations.
+                </p>
+                <div class="inline-block bg-white/50 p-6 rounded-lg text-left border border-amber-200">
+                    <h3 class="text-3xl font-semibold mb-3 text-amber-900">Key Takeaways:</h3>
+                    <ul class="list-disc list-inside space-y-2 text-lg">
+                        <li>Climate is the primary driver of biome characteristics.</li>
+                        <li>Life adapts to extreme conditions in remarkable ways.</li>
+                        <li>Human activity poses a significant threat to both environments.</li>
+                        <li>Conservation efforts are crucial to protect these vital ecosystems.</li>
+                    </ul>
+                </div>
+                 <p class="mt-8 text-2xl font-semibold text-amber-900">What are your thoughts? Let's discuss!</p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Section 8: Footer -->
+    <footer class="bg-gray-200 text-gray-600 py-10 border-t-4 border-gray-300">
+        <div class="container mx-auto px-6 text-center">
+            <div class="mb-4">
+                 <h4 class="text-3xl font-bold text-gray-800">Tundra vs. Equatorial Seminar</h4>
+            </div>
+            <p class="text-lg">Presented by: <span class="font-semibold text-gray-800">ARJUN P.A. (10 E)</span></p>
+            <p class="text-lg">School: <span class="font-semibold text-gray-800">GHS Mannancherry</span></p>
+            <p class="mb-4 text-lg">Submitted to: <span class="font-semibold text-gray-800">Fousiya Mam, Social Science Teacher</span></p>
+            <p class="text-sm text-gray-500 mt-6">&copy; 2024 Arjun P.A. All rights reserved.</p>
+        </div>
+    </footer>
+    
+    <script>
+        // Simple mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when a link is clicked
+        const mobileNavLinks = mobileMenu.querySelectorAll('a');
+        mobileNavLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
+
